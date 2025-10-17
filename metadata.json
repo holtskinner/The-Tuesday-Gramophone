@@ -1,0 +1,5 @@
+{
+  "name": "The Tuesday Gramophone",
+  "description": "An elegant Art Deco music recommender that provides curated playlists, but with a catch: it only works on Tuesdays. Based on Vibe Coding challenge rolls 18, 11, and 5.",
+  "requestFramePermissions": []
+}
